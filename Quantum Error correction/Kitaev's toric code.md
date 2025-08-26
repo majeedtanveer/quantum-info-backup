@@ -37,7 +37,7 @@ Logical operators $\{Z_L^{(1)},Z_L^{(2)},X_L^{(1)},X_L^{(2)}\}$ correspond to no
 	$[Z_L^{(1)},X_L^{(2)}]=[X_L^{(1)},Z_L^{(2)}]=0$
 	thus $[O_L^{(1)},O_L^{(2)}]=0 \quad \checkmark$
 - Note that logical operators don‘t have unique qubit support (which means that they do not reach any arbitrary qubit normally) but can be deformed by multiplication with stabilizer operators which act trivially on logical states:
-- ![[Pasted image 20250813102404.jpg]]
+![[Pasted image 20250813102404.jpg]]
 The deformed operators have the same action on logical states:
 
 $\tilde{Z}_L^{(1)}|\psi\rangle_L=Z_L^{(1)}S_Z|\psi\rangle_L=Z_L^{(1)}|\psi\rangle_L$

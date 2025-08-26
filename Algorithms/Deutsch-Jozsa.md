@@ -1,4 +1,4 @@
-The Deutsch-Josza Algorithm is the multifunction generalization of the [[Deutsch]] Algorithm.
+The Deutsch-Jozsa Algorithm is the multifunction generalization of the [[Deutsch]] Algorithm.
 
 ### Problem
 - For N=$2^n$, we are given an N-bit String $x \in \{0,1\}^N$ as input such that either:
@@ -20,7 +20,7 @@ $\Rightarrow$ A classical algorithm requires in general $\frac{N}{2} + 1$ evalua
 ### Quantum Computation
 - **Claim**: we can do better, with a single evaluation of f. We won‘t (in fact must not) obtain any information on the individual values $x_i=f(i)$, if we will be able to answer the question
 #### The query setting
-- Many quantum algorithms work with queries (including [[Grover]] and [[Shor]])
+- Many quantum algorithms work with queries (including [[Grover]] and [[Shor's algorithm|Shor]])
 - We can think of the inputs as an N-bit memory, which we can access at any point of our choice (RAM)
 - A memory access is via a so-called „black-box“, which outputs bit $x_i$ on input $i$
 - As a quantum operation, this is realized by the (n+1)-qubit unitary $O_x: | i,b \rangle \rightarrow |i, b \oplus x_i \rangle$, with address register of n qubits $i \in \{0,1\}^n$ target bit $b \in \{0,1\}$

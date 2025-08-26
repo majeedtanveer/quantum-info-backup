@@ -1,6 +1,6 @@
 The Phase-Gate S is as follows:
 
-$X = \begin{pmatrix}  1 & 0 \\  0 & i  \end{pmatrix}$
+$S = \begin{pmatrix}  1 & 0 \\  0 & i  \end{pmatrix}$
 
 ## Identities
 

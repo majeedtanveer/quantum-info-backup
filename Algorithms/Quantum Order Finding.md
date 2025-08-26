@@ -145,6 +145,6 @@ $\Rightarrow$ Overall cost $O(L^3)$, this can be reduced to almost $O(L^2)$ by u
 		- apply continued fraction algorithm
 ### Circuit Implementation
 
-
+![[Pasted image 20250826120415.png]]
 ### Next step
 Factoring can be reduced to Order finding which is the most important ingredient in [[Shor‘s algorithm]]

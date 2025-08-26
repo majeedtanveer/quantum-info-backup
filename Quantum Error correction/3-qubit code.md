@@ -41,6 +41,9 @@ $\Rightarrow$ 3-qubit code is not a **complete** code.
 #### Robustness
 The probability to correct error(s) is the following:
 $p_\text{corr}=(1-p)^3+3p(1-p)^2=1-3p^2+2p^3$
+
+This is consistent to the [[Quantum Error Correction#Improvements|failure probability]] $p_\text{fail}=\binom{3}{2}p^{2}\cdot(1-p)+O(p^{3})$.
+
 ![[Pasted image 20250811154800.jpg]]
 
 Here for $p<\frac{1}{2}$, $p_\text{corr} > 1-p$, thus better protection offered by 3-qubit code.
