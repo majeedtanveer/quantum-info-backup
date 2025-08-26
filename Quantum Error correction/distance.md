@@ -1,0 +1,1 @@
+The code distance $d$ is the smallest [[weight]] i.e. the number of physical qubits that a logical operator has support on.
